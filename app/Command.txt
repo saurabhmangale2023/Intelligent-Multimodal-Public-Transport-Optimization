@@ -1,0 +1,5 @@
+cd "d:\KIT\TY\SEM_VI\MP IV\Project"
+python -m uvicorn app.backend.main:app --host 0.0.0.0 --port 8000 --reload
+
+
+frontend 'npm run dev'

@@ -1,0 +1,110 @@
+[
+  {
+    "Route_ID": 105,
+    "priority": "MODERATE",
+    "overload_pct": 9.62,
+    "buses_recommended": 7,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 3092.0,
+    "forecast_demand": 3389.575248369565
+  },
+  {
+    "Route_ID": 112,
+    "priority": "MODERATE",
+    "overload_pct": 9.4,
+    "buses_recommended": 7,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 2810.0,
+    "forecast_demand": 3074.227889130435
+  },
+  {
+    "Route_ID": 104,
+    "priority": "MODERATE",
+    "overload_pct": 9.16,
+    "buses_recommended": 7,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 3145.0,
+    "forecast_demand": 3432.9916342391307
+  },
+  {
+    "Route_ID": 101,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 5,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 3836.0,
+    "forecast_demand": 3444.9727548913042
+  },
+  {
+    "Route_ID": 102,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 5,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 3348.0,
+    "forecast_demand": 3063.353386956522
+  },
+  {
+    "Route_ID": 103,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 5,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 3773.0,
+    "forecast_demand": 3463.091127717391
+  },
+  {
+    "Route_ID": 106,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 4,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 2834.0,
+    "forecast_demand": 2028.8782141304346
+  },
+  {
+    "Route_ID": 107,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 3,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 3246.0,
+    "forecast_demand": 2062.1960005434785
+  },
+  {
+    "Route_ID": 108,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 3,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 3079.0,
+    "forecast_demand": 2158.409764673913
+  },
+  {
+    "Route_ID": 109,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 5,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 2254.0,
+    "forecast_demand": 1817.8980478260871
+  },
+  {
+    "Route_ID": 110,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 4,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 2633.0,
+    "forecast_demand": 2145.3353641304348
+  },
+  {
+    "Route_ID": 111,
+    "priority": "OK",
+    "overload_pct": 0.0,
+    "buses_recommended": 5,
+    "residual_overload_pct": 0.0,
+    "baseline_capacity": 3102.0,
+    "forecast_demand": 2912.9977375
+  }
+]

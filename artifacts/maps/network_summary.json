@@ -1,0 +1,24 @@
+{
+  "total_routes": 12,
+  "total_stops": 60,
+  "total_mappings": 153,
+  "route_types": {
+    "City": 4,
+    "Express": 3,
+    "Feeder": 3,
+    "Intercity": 2
+  },
+  "zones": {
+    "Core_Deira": 13,
+    "CBD_Downtown": 10,
+    "Res_InternationalCity": 9,
+    "CBD_BusinessBay": 8,
+    "Res_AlQusais": 8,
+    "Ind_JebelAli": 7,
+    "Coastal_Marina": 5
+  },
+  "center": [
+    25.179750862467223,
+    55.2868864086075
+  ]
+}

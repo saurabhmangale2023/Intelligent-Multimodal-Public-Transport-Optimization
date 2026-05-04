@@ -1,0 +1,490 @@
+{
+  "30": [
+    {
+      "Route_ID": 101,
+      "baseline_capacity": 3836.0,
+      "forecast_demand": 3444.9727548913042,
+      "demand_gap": -391.02724510869575,
+      "overload_pct": 0.0,
+      "buses_allocated": 3,
+      "residual_gap": -1441.0272451086958,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 102,
+      "baseline_capacity": 3348.0,
+      "forecast_demand": 3063.353386956522,
+      "demand_gap": -284.6466130434778,
+      "overload_pct": 0.0,
+      "buses_allocated": 3,
+      "residual_gap": -1334.6466130434778,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 103,
+      "baseline_capacity": 3773.0,
+      "forecast_demand": 3463.091127717391,
+      "demand_gap": -309.9088722826091,
+      "overload_pct": 0.0,
+      "buses_allocated": 3,
+      "residual_gap": -1359.908872282609,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 104,
+      "baseline_capacity": 3145.0,
+      "forecast_demand": 3432.9916342391307,
+      "demand_gap": 287.9916342391307,
+      "overload_pct": 9.16,
+      "buses_allocated": 4,
+      "residual_gap": -1112.0083657608693,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 105,
+      "baseline_capacity": 3092.0,
+      "forecast_demand": 3389.575248369565,
+      "demand_gap": 297.5752483695651,
+      "overload_pct": 9.62,
+      "buses_allocated": 4,
+      "residual_gap": -1102.424751630435,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 106,
+      "baseline_capacity": 2834.0,
+      "forecast_demand": 2028.8782141304346,
+      "demand_gap": -805.1217858695654,
+      "overload_pct": 0.0,
+      "buses_allocated": 1,
+      "residual_gap": -1155.1217858695654,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 107,
+      "baseline_capacity": 3246.0,
+      "forecast_demand": 2062.1960005434785,
+      "demand_gap": -1183.8039994565215,
+      "overload_pct": 0.0,
+      "buses_allocated": 0,
+      "residual_gap": -1183.8039994565215,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 108,
+      "baseline_capacity": 3079.0,
+      "forecast_demand": 2158.409764673913,
+      "demand_gap": -920.5902353260872,
+      "overload_pct": 0.0,
+      "buses_allocated": 1,
+      "residual_gap": -1270.5902353260872,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 109,
+      "baseline_capacity": 2254.0,
+      "forecast_demand": 1817.8980478260871,
+      "demand_gap": -436.1019521739129,
+      "overload_pct": 0.0,
+      "buses_allocated": 2,
+      "residual_gap": -1136.1019521739129,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 110,
+      "baseline_capacity": 2633.0,
+      "forecast_demand": 2145.3353641304348,
+      "demand_gap": -487.66463586956525,
+      "overload_pct": 0.0,
+      "buses_allocated": 2,
+      "residual_gap": -1187.6646358695652,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 111,
+      "baseline_capacity": 3102.0,
+      "forecast_demand": 2912.9977375,
+      "demand_gap": -189.00226250000014,
+      "overload_pct": 0.0,
+      "buses_allocated": 3,
+      "residual_gap": -1239.0022625000001,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 112,
+      "baseline_capacity": 2810.0,
+      "forecast_demand": 3074.227889130435,
+      "demand_gap": 264.22788913043496,
+      "overload_pct": 9.4,
+      "buses_allocated": 4,
+      "residual_gap": -1135.772110869565,
+      "residual_overload_pct": 0.0
+    }
+  ],
+  "60": [
+    {
+      "Route_ID": 101,
+      "baseline_capacity": 3836.0,
+      "forecast_demand": 3444.9727548913042,
+      "demand_gap": -391.02724510869575,
+      "overload_pct": 0.0,
+      "buses_allocated": 5,
+      "residual_gap": -2141.0272451086958,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 102,
+      "baseline_capacity": 3348.0,
+      "forecast_demand": 3063.353386956522,
+      "demand_gap": -284.6466130434778,
+      "overload_pct": 0.0,
+      "buses_allocated": 5,
+      "residual_gap": -2034.6466130434778,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 103,
+      "baseline_capacity": 3773.0,
+      "forecast_demand": 3463.091127717391,
+      "demand_gap": -309.9088722826091,
+      "overload_pct": 0.0,
+      "buses_allocated": 5,
+      "residual_gap": -2059.908872282609,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 104,
+      "baseline_capacity": 3145.0,
+      "forecast_demand": 3432.9916342391307,
+      "demand_gap": 287.9916342391307,
+      "overload_pct": 9.16,
+      "buses_allocated": 7,
+      "residual_gap": -2162.0083657608693,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 105,
+      "baseline_capacity": 3092.0,
+      "forecast_demand": 3389.575248369565,
+      "demand_gap": 297.5752483695651,
+      "overload_pct": 9.62,
+      "buses_allocated": 7,
+      "residual_gap": -2152.424751630435,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 106,
+      "baseline_capacity": 2834.0,
+      "forecast_demand": 2028.8782141304346,
+      "demand_gap": -805.1217858695654,
+      "overload_pct": 0.0,
+      "buses_allocated": 4,
+      "residual_gap": -2205.1217858695654,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 107,
+      "baseline_capacity": 3246.0,
+      "forecast_demand": 2062.1960005434785,
+      "demand_gap": -1183.8039994565215,
+      "overload_pct": 0.0,
+      "buses_allocated": 3,
+      "residual_gap": -2233.8039994565215,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 108,
+      "baseline_capacity": 3079.0,
+      "forecast_demand": 2158.409764673913,
+      "demand_gap": -920.5902353260872,
+      "overload_pct": 0.0,
+      "buses_allocated": 3,
+      "residual_gap": -1970.5902353260872,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 109,
+      "baseline_capacity": 2254.0,
+      "forecast_demand": 1817.8980478260871,
+      "demand_gap": -436.1019521739129,
+      "overload_pct": 0.0,
+      "buses_allocated": 5,
+      "residual_gap": -2186.1019521739127,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 110,
+      "baseline_capacity": 2633.0,
+      "forecast_demand": 2145.3353641304348,
+      "demand_gap": -487.66463586956525,
+      "overload_pct": 0.0,
+      "buses_allocated": 4,
+      "residual_gap": -1887.6646358695652,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 111,
+      "baseline_capacity": 3102.0,
+      "forecast_demand": 2912.9977375,
+      "demand_gap": -189.00226250000014,
+      "overload_pct": 0.0,
+      "buses_allocated": 5,
+      "residual_gap": -1939.0022625000001,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 112,
+      "baseline_capacity": 2810.0,
+      "forecast_demand": 3074.227889130435,
+      "demand_gap": 264.22788913043496,
+      "overload_pct": 9.4,
+      "buses_allocated": 7,
+      "residual_gap": -2185.772110869565,
+      "residual_overload_pct": 0.0
+    }
+  ],
+  "90": [
+    {
+      "Route_ID": 101,
+      "baseline_capacity": 3836.0,
+      "forecast_demand": 3444.9727548913042,
+      "demand_gap": -391.02724510869575,
+      "overload_pct": 0.0,
+      "buses_allocated": 8,
+      "residual_gap": -3191.0272451086958,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 102,
+      "baseline_capacity": 3348.0,
+      "forecast_demand": 3063.353386956522,
+      "demand_gap": -284.6466130434778,
+      "overload_pct": 0.0,
+      "buses_allocated": 8,
+      "residual_gap": -3084.646613043478,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 103,
+      "baseline_capacity": 3773.0,
+      "forecast_demand": 3463.091127717391,
+      "demand_gap": -309.9088722826091,
+      "overload_pct": 0.0,
+      "buses_allocated": 8,
+      "residual_gap": -3109.908872282609,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 104,
+      "baseline_capacity": 3145.0,
+      "forecast_demand": 3432.9916342391307,
+      "demand_gap": 287.9916342391307,
+      "overload_pct": 9.16,
+      "buses_allocated": 9,
+      "residual_gap": -2862.0083657608693,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 105,
+      "baseline_capacity": 3092.0,
+      "forecast_demand": 3389.575248369565,
+      "demand_gap": 297.5752483695651,
+      "overload_pct": 9.62,
+      "buses_allocated": 9,
+      "residual_gap": -2852.424751630435,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 106,
+      "baseline_capacity": 2834.0,
+      "forecast_demand": 2028.8782141304346,
+      "demand_gap": -805.1217858695654,
+      "overload_pct": 0.0,
+      "buses_allocated": 6,
+      "residual_gap": -2905.1217858695654,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 107,
+      "baseline_capacity": 3246.0,
+      "forecast_demand": 2062.1960005434785,
+      "demand_gap": -1183.8039994565215,
+      "overload_pct": 0.0,
+      "buses_allocated": 5,
+      "residual_gap": -2933.8039994565215,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 108,
+      "baseline_capacity": 3079.0,
+      "forecast_demand": 2158.409764673913,
+      "demand_gap": -920.5902353260872,
+      "overload_pct": 0.0,
+      "buses_allocated": 6,
+      "residual_gap": -3020.590235326087,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 109,
+      "baseline_capacity": 2254.0,
+      "forecast_demand": 1817.8980478260871,
+      "demand_gap": -436.1019521739129,
+      "overload_pct": 0.0,
+      "buses_allocated": 7,
+      "residual_gap": -2886.1019521739127,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 110,
+      "baseline_capacity": 2633.0,
+      "forecast_demand": 2145.3353641304348,
+      "demand_gap": -487.66463586956525,
+      "overload_pct": 0.0,
+      "buses_allocated": 7,
+      "residual_gap": -2937.6646358695652,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 111,
+      "baseline_capacity": 3102.0,
+      "forecast_demand": 2912.9977375,
+      "demand_gap": -189.00226250000014,
+      "overload_pct": 0.0,
+      "buses_allocated": 8,
+      "residual_gap": -2989.0022625,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 112,
+      "baseline_capacity": 2810.0,
+      "forecast_demand": 3074.227889130435,
+      "demand_gap": 264.22788913043496,
+      "overload_pct": 9.4,
+      "buses_allocated": 9,
+      "residual_gap": -2885.772110869565,
+      "residual_overload_pct": 0.0
+    }
+  ],
+  "60_high_demand": [
+    {
+      "Route_ID": 101,
+      "baseline_capacity": 3836.0,
+      "forecast_demand": 3961.7186681249996,
+      "demand_gap": 125.71866812499957,
+      "overload_pct": 3.28,
+      "buses_allocated": 5,
+      "residual_gap": -1624.2813318750004,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 102,
+      "baseline_capacity": 3348.0,
+      "forecast_demand": 3522.8563950000002,
+      "demand_gap": 174.85639500000025,
+      "overload_pct": 5.22,
+      "buses_allocated": 5,
+      "residual_gap": -1575.1436049999998,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 103,
+      "baseline_capacity": 3773.0,
+      "forecast_demand": 3982.5547968749993,
+      "demand_gap": 209.55479687499928,
+      "overload_pct": 5.55,
+      "buses_allocated": 6,
+      "residual_gap": -1890.4452031250007,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 104,
+      "baseline_capacity": 3145.0,
+      "forecast_demand": 3947.940379375,
+      "demand_gap": 802.9403793749998,
+      "overload_pct": 25.53,
+      "buses_allocated": 7,
+      "residual_gap": -1647.0596206250002,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 105,
+      "baseline_capacity": 3092.0,
+      "forecast_demand": 3898.0115356249994,
+      "demand_gap": 806.0115356249994,
+      "overload_pct": 26.07,
+      "buses_allocated": 7,
+      "residual_gap": -1643.9884643750006,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 106,
+      "baseline_capacity": 2834.0,
+      "forecast_demand": 2333.2099462499996,
+      "demand_gap": -500.7900537500004,
+      "overload_pct": 0.0,
+      "buses_allocated": 4,
+      "residual_gap": -1900.7900537500004,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 107,
+      "baseline_capacity": 3246.0,
+      "forecast_demand": 2371.525400625,
+      "demand_gap": -874.4745993749998,
+      "overload_pct": 0.0,
+      "buses_allocated": 2,
+      "residual_gap": -1574.4745993749998,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 108,
+      "baseline_capacity": 3079.0,
+      "forecast_demand": 2482.1712293749997,
+      "demand_gap": -596.8287706250003,
+      "overload_pct": 0.0,
+      "buses_allocated": 3,
+      "residual_gap": -1646.8287706250003,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 109,
+      "baseline_capacity": 2254.0,
+      "forecast_demand": 2090.582755,
+      "demand_gap": -163.4172450000001,
+      "overload_pct": 0.0,
+      "buses_allocated": 4,
+      "residual_gap": -1563.417245,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 110,
+      "baseline_capacity": 2633.0,
+      "forecast_demand": 2467.1356687499997,
+      "demand_gap": -165.8643312500003,
+      "overload_pct": 0.0,
+      "buses_allocated": 4,
+      "residual_gap": -1565.8643312500003,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 111,
+      "baseline_capacity": 3102.0,
+      "forecast_demand": 3349.9473981249994,
+      "demand_gap": 247.94739812499938,
+      "overload_pct": 7.99,
+      "buses_allocated": 6,
+      "residual_gap": -1852.0526018750006,
+      "residual_overload_pct": 0.0
+    },
+    {
+      "Route_ID": 112,
+      "baseline_capacity": 2810.0,
+      "forecast_demand": 3535.3620725,
+      "demand_gap": 725.3620725000001,
+      "overload_pct": 25.81,
+      "buses_allocated": 7,
+      "residual_gap": -1724.6379275,
+      "residual_overload_pct": 0.0
+    }
+  ]
+}
